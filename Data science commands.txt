@@ -1,0 +1,14 @@
+
+to install all the required 
+
+   python -m venv projectenv
+
+   projectenv\scripts\activate
+
+   pip install -r requirements.txt
+
+   python.exe -m pip install --upgrade pip
+
+installs all the libraries mentioned in the requirements.txt
+
+   pip install -r requirements.txt
